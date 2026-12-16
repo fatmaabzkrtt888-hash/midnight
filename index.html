@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIDNIGHT | Kampüsten Kaçış</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Başlangıç ekranı -->
+    <div id="start-screen">
+        <div class="intro">
+            <p class="eyebrow">BİR GECE. BİR KAMPÜS. BİR SIR.</p>
+
+            <h1>MIDNIGHT</h1>
+
+            <h2>Kampüsten Kaçış</h2>
+
+            <p class="story">
+                Saat gece yarısını geçti. Kampüste yalnızsın.
+                Elektrikler kesildi ve çıkış kapıları kilitlendi.
+                Gizli ipuçlarını bul, şifreleri çöz ve
+                zaman dolmadan kampüsten kaç.
+            </p>
+
+            <button id="start-btn">OYUNA BAŞLA</button>
+            <button id="help-btn">NASIL OYNANIR?</button>
+
+            <p class="credit">Designed by Fatma Bozkurt</p>
+        </div>
+    </div>
+
+    <!-- Kontroller -->
+    <div id="help-screen" hidden>
+        <h2>Nasıl Oynanır?</h2>
+
+        <p>W A S D — Hareket et</p>
+        <p>Fare — Etrafına bak</p>
+        <p>E — Etkileşime geç</p>
+        <p>F — El feneri</p>
+        <p>Q — UV ışığı</p>
+        <p>R – Koşma modunu aç / kapat</p>
+        <p>ESC — Duraklat</p>
+        <p>M – Sesi aç / kapat</p>
+
+        <button id="back-btn">GERİ DÖN</button>
+    </div>
+
+    <!-- 3D oyun alanı -->
+    <div id="game-container"></div>
+
+    <!-- Oyun arayüzü -->
+    <div id="hud" hidden>
+        <div id="timer">10:00</div>
+
+        <div id="mission">
+            GÖREV: Elektrik odasını bul.
+        </div>
+
+        <div id="inventory">
+            İpuçları: 0 / 3
+        </div>
+
+        <div id="crosshair">+</div>
+
+        <div id="interaction"></div>
+
+        <div id="flashlight-status">
+            El feneri: Kapalı
+        </div>
+    </div>
+
+    <!-- Bitiş ekranı -->
+    <div id="end-screen" hidden>
+        <h1 id="end-title"></h1>
+        <p id="end-message"></p>
+        <button id="restart-btn">TEKRAR OYNA</button>
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
